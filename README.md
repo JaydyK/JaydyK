@@ -1,6 +1,6 @@
 ### Hi, I'm Jaydy 👋
 
-Student researcher in **neuroscience** and **biomedical engineering**, based in Brisbane, Australia.
+I'm a high-school student researcher in **neuroscience** and **biomedical engineering**, based in Brisbane, Australia.
 I study how the brain works and build tools that measure it.
 
 🌐 **[jaydyk.github.io](https://jaydyk.github.io)**
